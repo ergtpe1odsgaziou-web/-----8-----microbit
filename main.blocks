@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><comment id="naT=nGhy^Lav!J-o_+_r" x="566" y="47" w="246" h="126">Τοποθετώ τα πλακίδια έτσι ώστε να αναβοσβήνει μια καρδούλα</comment><block type="pxt-on-start" id="KNFHz;nHgb(zX])IlGl2" x="0" y="0"></block><block type="device_forever" id="!DQFE2PGCO|cNo@Vuxxo" x="256" y="1"></block><block type="device_show_leds" id="zC8*Z$qHo0VKvgc*lKd7" disabled-reasons="pxt_automatic_disabled" x="183" y="223"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block><block type="basic_show_icon" id="`#?vz/?hXiQ0(PHHOvoQ" disabled-reasons="pxt_automatic_disabled" x="451" y="291"><field name="i">IconNames.Heart</field></block></xml>
